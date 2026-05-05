@@ -20,3 +20,35 @@ header, section {
     margin: 20px auto; /* Centering trick */
     padding: 40px;
 }
+
+/* 4. Visual Styling (Cards, Colors, Shadows) */
+header, section {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    background-color: #2c3e50;
+    color: white;
+}
+
+h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* 5. Skills List Styling */
+ul {
+    list-style: none;
+}
+
+li {
+    background: #e1e8ed;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 4px;
+}
